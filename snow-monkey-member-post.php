@@ -2,8 +2,8 @@
 /**
  * Plugin name: Snow Monkey Member Post
  * Description: It's a plugin that provides a function that allows only logged-in users to view articles.
- * Version: 6.2.7
- * Tested up to: 7.1
+ * Version: 6.2.8
+ * Tested up to: 7.2
  * Requires at least: 6.7
  * Requires PHP: 7.4
  *
