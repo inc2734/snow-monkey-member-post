@@ -39,7 +39,7 @@ $id_prefix = wp_unique_id( 'smmp-register-' ) . '-';
 			<label for="<?php echo esc_attr( $id_prefix . 'username' ); ?>" class="screen-reader-text"><?php esc_html_e( 'Username', 'snow-monkey-member-post' ); ?></label>
 			<div class="c-form-control c-form-control--has-icon">
 				<div class="c-form-control__icon">
-					<i class="fas fa-user" title="<?php esc_attr_e( 'Username', 'snow-monkey-member-post' ); ?>"></i>
+					<i class="fas fa-user" aria-hidden="true"></i>
 				</div>
 				<input type="text" name="user_login" id="<?php echo esc_attr( $id_prefix . 'username' ); ?>" value="">
 			</div>
@@ -48,7 +48,7 @@ $id_prefix = wp_unique_id( 'smmp-register-' ) . '-';
 			<label for="<?php echo esc_attr( $id_prefix . 'email' ); ?>" class="screen-reader-text"><?php esc_html_e( 'Email', 'snow-monkey-member-post' ); ?></label>
 			<div class="c-form-control c-form-control--has-icon">
 				<div class="c-form-control__icon">
-					<i class="fas fa-envelope" title="<?php esc_attr_e( 'Email', 'snow-monkey-member-post' ); ?>"></i>
+					<i class="fas fa-envelope" aria-hidden="true"></i>
 				</div>
 				<input type="email" name="user_email" id="<?php echo esc_attr( $id_prefix . 'email' ); ?>" value="">
 			</div>

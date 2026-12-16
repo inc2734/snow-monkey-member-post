@@ -39,7 +39,7 @@ $id_prefix = wp_unique_id( 'smmp-login-' ) . '-';
 			<label for="<?php echo esc_attr( $id_prefix . 'username' ); ?>" class="screen-reader-text"><?php esc_html_e( 'Username or Email Address', 'snow-monkey-member-post' ); ?></label>
 			<div class="c-form-control c-form-control--has-icon">
 				<div class="c-form-control__icon">
-					<i class="fas fa-user" title="<?php esc_attr_e( 'Username or Email Address', 'snow-monkey-member-post' ); ?>"></i>
+					<i class="fas fa-user" aria-hidden="true"></i>
 				</div>
 				<input type="text" name="log" id="<?php echo esc_attr( $id_prefix . 'username' ); ?>" value="">
 			</div>
@@ -48,7 +48,7 @@ $id_prefix = wp_unique_id( 'smmp-login-' ) . '-';
 			<label for="<?php echo esc_attr( $id_prefix . 'password' ); ?>" class="screen-reader-text"><?php esc_html_e( 'Password', 'snow-monkey-member-post' ); ?></label>
 			<div class="c-form-control c-form-control--has-icon">
 				<div class="c-form-control__icon">
-					<i class="fas fa-key" title="<?php esc_attr_e( 'Password', 'snow-monkey-member-post' ); ?>"></i>
+					<i class="fas fa-key" aria-hidden="true"></i>
 				</div>
 				<input type="password" name="pwd" id="<?php echo esc_attr( $id_prefix . 'password' ); ?>" value="">
 			</div>
